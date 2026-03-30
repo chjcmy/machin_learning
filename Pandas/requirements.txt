@@ -40,7 +40,7 @@ polars-runtime-32==1.36.1
 prompt-toolkit==3.0.52
 psutil==7.2.1
 pure-eval==0.2.3
-pygments==2.19.2
+pygments==2.20.0
 pyparsing==3.3.1
 python-dateutil==2.9.0.post0
 pytz==2025.2
